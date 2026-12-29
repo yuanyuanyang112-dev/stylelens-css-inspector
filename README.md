@@ -6,7 +6,7 @@
 
 A lightweight, privacy-first **Manifest V3 Chrome extension** for inspecting computed CSS, extracting full-page color & font palettes, converting elements to Tailwind classes, and downloading clean SVGs (fixing `currentColor` and missing `viewBox` bugs).
 
-**[Install StyleLens Free on Chrome Web Store](https://chromewebstore.google.com/detail/jckkhfoklpimpcobbpojjlkldaflcmcf)**
+**[Install StyleLens Free on Chrome Web Store](https://chromewebstore.google.com/detail/jckkhfoklpimpcobbpojjlkldaflcmcf)** · **[Product Hunt Launch](https://www.producthunt.com/posts/stylelens-2)**
 
 ![StyleLens CSS Inspector](https://yuanyuanyang112-dev.github.io/stylelens-privacy/screenshot-1-css-inspector.jpg)
 
